@@ -17,6 +17,13 @@
 
 <br/>
 
+I'm Kai Xiu Huang (黃楷修), an R&D engineer in Taipei.
+
+- **Now:** low-latency trading engine and risk control in C++ at K-WAY Information Corp
+- **Building:** [Blink Market](https://kxhuang.dev/2026/06/06/BlinkMarket/), a prediction market run by autonomous agents
+- **Research:** [SuiAudit](https://kxhuang.dev/2026/03/03/SuiAudit/), AI auditing for Sui Move contracts
+- **Focus:** quantitative and high-frequency trading, blockchain finance
+
 ### Projects &nbsp;<sub><sup>專案</sup></sub>
 
 <p align="center">
