@@ -16,7 +16,7 @@ text { font-family: 'Outfit', -apple-system, 'Segoe UI', 'PingFang TC', 'Noto Sa
   <text x="24" y="38" font-size="13" fill="#757575">05</text>
   <text x="386" y="38" font-size="13" fill="#757575" text-anchor="end">2025 · 10</text>
   <text x="24" y="76" font-size="21" font-weight="600" fill="#f2f2f2" letter-spacing="-0.4">BlueLink</text>
-  <text x="24" y="102" font-size="14" fill="#a2a2a2">Tokenized blue bonds on Sui — funding ocean</text><text x="24" y="123" font-size="14" fill="#a2a2a2">conservation, with principal tracked on-chain.</text>
+  <text x="24" y="102" font-size="14" fill="#a2a2a2">Platform for issuing blue bonds on Sui to fund</text><text x="24" y="123" font-size="14" fill="#a2a2a2">ocean projects. No longer maintained.</text>
 </g>
 <line class="draw" pathLength="1" x1="24" x2="386" y1="142" y2="142" stroke="#232323" style="animation-delay:0.78s"/>
 <g class="up" style="animation-delay:0.93s">

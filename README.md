@@ -44,7 +44,7 @@ I'm Kai Xiu Huang (黃楷修), an R&D engineer in Taipei.
 - [Sui Bootcamp: Building an On-Chain Chat App in 24 Hours](https://kxhuang.dev/2025/12/10/Sui_bootcamp/) <sub>2025-12-10</sub>
 <!-- BLOG-POST-LIST:END -->
 
-<sub>→ <a href="https://kxhuang.dev/blog">All writing</a></sub>
+<sub>→ <a href="https://kxhuang.dev/blog/">All writing</a></sub>
 
 ### Activity &nbsp;<sub><sup>動態</sup></sub>
 

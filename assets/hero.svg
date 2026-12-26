@@ -42,8 +42,8 @@ text { font-family: 'Outfit', -apple-system, 'Segoe UI', 'PingFang TC', 'Noto Sa
 </g>
   <g class="up" style="animation-delay:1.00s">
     <line x1="40" x2="800" y1="236" y2="236" stroke="#232323"/>
-    <g class="en"><text x="40" y="262" font-size="14" fill="#757575">Now</text><text x="150" y="262" font-size="15"><tspan fill="#f2f2f2">Low-latency trading engine &amp; risk control in C++ for a Tier-1 brokerage</tspan></text></g>
-    <g class="zh"><text x="40" y="262" font-size="14" fill="#757575">現任</text><text x="150" y="262" font-size="15"><tspan fill="#f2f2f2">以 C++ 為一線券商開發低延遲交易引擎與風控</tspan></text></g>
+    <g class="en"><text x="40" y="262" font-size="14" fill="#757575">Now</text><text x="150" y="262" font-size="15"><tspan fill="#f2f2f2">R&amp;D engineer, low-latency trading engine and risk control in C++ for a Tier-1 brokerage</tspan></text></g>
+    <g class="zh"><text x="40" y="262" font-size="14" fill="#757575">現任</text><text x="150" y="262" font-size="15"><tspan fill="#f2f2f2">研發工程師，以 C++ 為一線券商開發低延遲交易引擎與風控</tspan></text></g>
   </g>
   <g class="up" style="animation-delay:1.12s">
     <line x1="40" x2="800" y1="276" y2="276" stroke="#232323"/>
@@ -62,8 +62,8 @@ text { font-family: 'Outfit', -apple-system, 'Segoe UI', 'PingFang TC', 'Noto Sa
   </g>
   <g class="up" style="animation-delay:1.48s">
     <line x1="40" x2="800" y1="396" y2="396" stroke="#232323"/>
-    <g class="en"><text x="40" y="422" font-size="14" fill="#757575">Stack</text><text x="150" y="422" font-size="15"><tspan fill="#f2f2f2">C++ · Go · Rust · Python · TypeScript · Sui Move</tspan></text></g>
-    <g class="zh"><text x="40" y="422" font-size="14" fill="#757575">技術</text><text x="150" y="422" font-size="15"><tspan fill="#f2f2f2">C++ · Go · Rust · Python · TypeScript · Sui Move</tspan></text></g>
+    <g class="en"><text x="40" y="422" font-size="14" fill="#757575">Stack</text><text x="150" y="422" font-size="15"><tspan fill="#f2f2f2">C++ · Python · TypeScript · Sui Move · Solidity · PyTorch · Linux/Unix</tspan></text></g>
+    <g class="zh"><text x="40" y="422" font-size="14" fill="#757575">技術</text><text x="150" y="422" font-size="15"><tspan fill="#f2f2f2">C++ · Python · TypeScript · Sui Move · Solidity · PyTorch · Linux/Unix</tspan></text></g>
   </g>
 <line class="draw" pathLength="1" x1="40" x2="800" y1="436" y2="436" stroke="#232323" style="animation-delay:1.6s"/>
 </svg>

@@ -29,12 +29,12 @@ text {{ font-family: 'Outfit', -apple-system, 'Segoe UI', 'PingFang TC', 'Noto S
 FACTS = [
     # (dt en, dt zh, dd en, dd zh); a leading "name — " is rendered bright
     ("Now", "現任",
-     "Low-latency trading engine & risk control in C++ for a Tier-1 brokerage",
-     "以 C++ 為一線券商開發低延遲交易引擎與風控"),
+     "R&D engineer, low-latency trading engine and risk control in C++ for a Tier-1 brokerage",
+     "研發工程師，以 C++ 為一線券商開發低延遲交易引擎與風控"),
     ("Building", "創業", "Blink Market — a prediction market run by autonomous agents", "Blink Market — 由自主 agent 營運的預測市場"),
     ("Research", "研究", "SuiAudit — AI auditing for Sui Move contracts", "SuiAudit — Sui Move 合約的 AI 稽核"),
     ("Focus", "專業", "Quantitative and high-frequency trading, blockchain finance", "量化與高頻交易、區塊鏈金融"),
-    ("Stack", "技術", "C++ · Go · Rust · Python · TypeScript · Sui Move", "C++ · Go · Rust · Python · TypeScript · Sui Move"),
+    ("Stack", "技術", "C++ · Python · TypeScript · Sui Move · Solidity · PyTorch · Linux/Unix", "C++ · Python · TypeScript · Sui Move · Solidity · PyTorch · Linux/Unix"),
 ]
 INTRO = ("Fintech &amp; blockchain developer, based in Taipei.", "金融交易與區塊鏈開發，樂於探索世界和新事物")
 
@@ -121,13 +121,13 @@ PROJECTS = [
     ("blink-market", "Blink Market", "2026 · 06",
      ["Prediction market run by autonomous agents:", "RFQ quotes, on-chain settlement."], "Solidity · RFQ · AI agents"),
     ("suiaudit", "SuiAudit", "2026 · 03",
-     ["Offline AI auditor for Sui Move contracts, built", "on Pure1 — a fine-tuned 7B model."], "LLM fine-tuning · Sui Move"),
+     ["Offline AI audit tool for Sui Move contracts. It", "runs Pure1, a fine-tuned 7B model."], "LLM fine-tuning · Sui Move"),
     ("clawd-actor", "clawd-actor", "2026 · 10",
      ["Claude Code mod: Clawd acts out what Claude", "is doing, on a little stage above the prompt."], "TypeScript · Claude Code"),
     ("crow", "Crow", "2026 · 06",
      ["Developer projects compete for survival on a", "shared 60×60 grid. Interact, or go extinct."], "TypeScript · Python · Docker"),
     ("bluelink", "BlueLink", "2025 · 10",
-     ["Tokenized blue bonds on Sui — funding ocean", "conservation, with principal tracked on-chain."], "Go · Sui Move · RWA"),
+     ["Platform for issuing blue bonds on Sui to fund", "ocean projects. No longer maintained."], "Go · Sui Move · RWA"),
     ("portfolio-manager", "Portfolio Manager", "2026 · 10",
      ["One dashboard for Schwab, OKX, Futu and", "on-chain wallets, plus a relative-strength engine."], "TypeScript · React · Quant"),
 ]
