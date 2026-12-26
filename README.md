@@ -32,7 +32,6 @@ I'm Kai Xiu Huang (黃楷修), an R&D engineer in Taipei.
   <a href="https://github.com/BrianHuang813/clawd-actor"><img src="assets/project-clawd-actor.svg" width="49%" alt="clawd-actor" /></a>
   <a href="https://github.com/BrianHuang813/Crow"><img src="assets/project-crow.svg" width="49%" alt="Crow" /></a>
   <a href="https://github.com/BrianHuang813/BlueLink-Backend"><img src="assets/project-bluelink.svg" width="49%" alt="BlueLink" /></a>
-  <a href="https://github.com/BrianHuang813/PortfolioManager"><img src="assets/project-portfolio-manager.svg" width="49%" alt="Portfolio Manager" /></a>
 </p>
 
 ### Writing &nbsp;<sub><sup>文章</sup></sub>

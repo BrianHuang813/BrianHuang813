@@ -128,8 +128,6 @@ PROJECTS = [
      ["Developer projects compete for survival on a", "shared 60×60 grid. Interact, or go extinct."], "TypeScript · Python · Docker"),
     ("bluelink", "BlueLink", "2025 · 10",
      ["Platform for issuing blue bonds on Sui to fund", "ocean projects. No longer maintained."], "Go · Sui Move · RWA"),
-    ("portfolio-manager", "Portfolio Manager", "2026 · 10",
-     ["One dashboard for Schwab, OKX, Futu and", "on-chain wallets, plus a relative-strength engine."], "TypeScript · React · Quant"),
 ]
 
 
