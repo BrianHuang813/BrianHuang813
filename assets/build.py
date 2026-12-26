@@ -31,8 +31,9 @@ FACTS = [
     ("Now", "現任",
      "Low-latency trading engine & risk control in C++ for a Tier-1 brokerage",
      "以 C++ 為一線券商開發低延遲交易引擎與風控"),
+    ("Building", "創業", "Blink Market — a prediction market run by autonomous agents", "Blink Market — 由自主 agent 營運的預測市場"),
     ("Research", "研究", "SuiAudit — AI auditing for Sui Move contracts", "SuiAudit — Sui Move 合約的 AI 稽核"),
-    ("Built", "作品", "Blink Market — a prediction market on Sui", "Blink Market — Sui 上的預測市場"),
+    ("Focus", "專業", "Quantitative and high-frequency trading, blockchain finance", "量化與高頻交易、區塊鏈金融"),
     ("Stack", "技術", "C++ · Go · Rust · Python · TypeScript · Sui Move", "C++ · Go · Rust · Python · TypeScript · Sui Move"),
 ]
 INTRO = ("Fintech &amp; blockchain developer, based in Taipei.", "金融交易與區塊鏈開發，樂於探索世界和新事物")
@@ -58,7 +59,7 @@ def sparkline(x0, y0, w, h, n=48, seed=801):
 
 
 def hero():
-    W, H = 840, 430
+    W, H = 840, 470
     path, (ex, ey) = sparkline(590, 104, 210, 52)
     nav = "".join(
         f'<text x="{x}" y="45" font-size="14" fill="{SOFT}">{t}</text>'
@@ -108,7 +109,7 @@ def hero():
   <text class="en" x="40" y="200" font-size="19" fill="{SOFT}">{INTRO[0]}</text>
   <text class="zh" x="40" y="200" font-size="19" fill="{SOFT}">{INTRO[1]}</text>
 </g>{"".join(rows)}
-<line class="draw" pathLength="1" x1="40" x2="800" y1="396" y2="396" stroke="{LINE}" style="animation-delay:1.6s"/>
+<line class="draw" pathLength="1" x1="40" x2="800" y1="436" y2="436" stroke="{LINE}" style="animation-delay:1.6s"/>
 </svg>
 '''
 
