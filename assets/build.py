@@ -119,7 +119,7 @@ def hero():
 PROJECTS = [
     # (slug, title, date, description lines, tags)
     ("blink-market", "Blink Market", "2026 · 06",
-     ["Binary prediction market on Sui: off-chain RFQ", "quotes, atomic on-chain settlement."], "Sui Move · RFQ · DeFi"),
+     ["Prediction market run by autonomous agents:", "RFQ quotes, on-chain settlement."], "Solidity · RFQ · AI agents"),
     ("suiaudit", "SuiAudit", "2026 · 03",
      ["Offline AI auditor for Sui Move contracts, built", "on Pure1 — a fine-tuned 7B model."], "LLM fine-tuning · Sui Move"),
     ("clawd-actor", "clawd-actor", "2026 · 10",
