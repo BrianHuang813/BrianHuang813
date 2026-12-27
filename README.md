@@ -36,11 +36,11 @@ I'm Kai Xiu Huang (黃楷修), an R&D engineer in Taipei.
 
 ### Writing &nbsp;<sub><sup>文章</sup></sub>
 
-<!-- BLOG-POST-LIST:START -->- [Blink Market — A Decentralized Prediction Market Run by Autonomous Agents](https://kxhuang.dev/2026/06/06/BlinkMarket/) <sub>2026-06-06</sub>
+<!-- BLOG-POST-LIST:START -->- [Low Latency Trading Systems: Notes from a Brokerage Backend](https://kxhuang.dev/2026/12/26/low-latency-trading-systems/) <sub>2026-12-26</sub>
+- [Blink Market — A Decentralized Prediction Market Run by Autonomous Agents](https://kxhuang.dev/2026/06/06/BlinkMarket/) <sub>2026-06-06</sub>
 - [What Gives Bitcoin Value? Consensus, Scarcity, and Utility](https://kxhuang.dev/2026/05/01/post_bitcoin_and_values/) <sub>2026-05-01</sub>
 - [SuiAudit — An AI Audit Tool for Sui Move Smart Contracts](https://kxhuang.dev/2026/03/03/SuiAudit/) <sub>2026-03-03</sub>
 - [Can a 7B Model Beat Frontier LLMs at Auditing Move? Inside SuiAudit Pure1](https://kxhuang.dev/2026/02/25/SuiAudit_paper/) <sub>2026-02-25</sub>
-- [Sui Bootcamp: Building an On-Chain Chat App in 24 Hours](https://kxhuang.dev/2025/12/10/Sui_bootcamp/) <sub>2025-12-10</sub>
 <!-- BLOG-POST-LIST:END -->
 
 <sub>→ <a href="https://kxhuang.dev/blog/">All writing</a></sub>
